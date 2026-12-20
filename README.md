@@ -16,14 +16,14 @@ it never edits your files.
 ## Install
 
 ```bash
-cmd login                        # skip if signed in
-cmd mods add cmd-mod-advisor     # add -g for all projects
+cmd login                              # skip if signed in
+cmd mods add DINOE-1/cmdc-advisor      # add -g for all projects
 ```
 
 or locally:
 
 ```bash
-cmd mods add ./cmd-mod-advisor
+cmd mods add ./
 ```
 
 That's it. Uses your Command Code key (`CMD_API_KEY` or `cmd login`). Advisor is off by default;

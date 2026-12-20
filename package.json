@@ -11,6 +11,7 @@
 		"subagent"
 	],
 	"license": "MIT",
+	"repository": "https://github.com/DINOE-1/cmdc-advisor",
 	"files": [
 		"index.ts",
 		"README.md"
