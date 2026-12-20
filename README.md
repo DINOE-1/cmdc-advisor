@@ -167,23 +167,3 @@ cmd --mod ./index.ts
 
 The two test apps have no build step: open `test/with-advisor/index.html` or
 `test/without-advisor/index.html` in a browser.
-
-## Publish
-
-```bash
-npm publish
-```
-
-Then add an entry to `mods/registry.json` in the public `CommandCodeAI/command-code` repo via a PR:
-
-```json
-{
-	"name": "cmd-mod-advisor",
-	"source": "cmd-mod-advisor",
-	"npm": "cmd-mod-advisor",
-	"description": "Advisor sub-agent preset: consult a stronger reviewer model with the full conversation, with /advisor model and /advisor effort controls.",
-	"author": {"name": "DINOE", "github": "https://github.com/DINOE-1"},
-	"kinds": ["command", "hook", "flag"],
-	"tags": ["advisor", "subagent", "review"]
-}
-```
