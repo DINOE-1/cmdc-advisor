@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Forge 3D</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header id="toolbar" role="toolbar" aria-label="Main toolbar">
+      <div class="brand" aria-hidden="true">
+        <span class="brand-mark"></span>Forge&nbsp;3D
+      </div>
+
+      <div class="tool-group" role="group" aria-label="Add primitives">
+        <button type="button" class="tbtn" data-action="add" data-type="box" aria-label="Add box">+ Box</button>
+        <button type="button" class="tbtn" data-action="add" data-type="sphere" aria-label="Add sphere">+ Sphere</button>
+        <button type="button" class="tbtn" data-action="add" data-type="cylinder" aria-label="Add cylinder">+ Cylinder</button>
+        <button type="button" class="tbtn" data-action="add" data-type="cone" aria-label="Add cone">+ Cone</button>
+        <button type="button" class="tbtn" data-action="add" data-type="torus" aria-label="Add torus">+ Torus</button>
+        <button type="button" class="tbtn" data-action="add" data-type="plane" aria-label="Add plane">+ Plane</button>
+      </div>
+
+      <div class="tool-sep" aria-hidden="true"></div>
+
+      <div class="tool-group" role="group" aria-label="Edit actions">
+        <button type="button" class="tbtn" data-action="duplicate" id="btn-duplicate" aria-label="Duplicate selected (Ctrl+D)">Duplicate</button>
+        <button type="button" class="tbtn danger" data-action="delete" id="btn-delete" aria-label="Delete selected (Delete key)">Delete</button>
+        <button type="button" class="tbtn" data-action="new-scene" id="btn-new-scene" aria-label="New scene">New Scene</button>
+      </div>
+
+      <div class="tool-sep" aria-hidden="true"></div>
+
+      <div class="tool-group" role="group" aria-label="History">
+        <button type="button" class="tbtn" data-action="undo" id="btn-undo" aria-label="Undo (Ctrl+Z)" disabled>&#8630; Undo</button>
+        <button type="button" class="tbtn" data-action="redo" id="btn-redo" aria-label="Redo (Ctrl+Shift+Z)" disabled>&#8631; Redo</button>
+      </div>
+
+      <div class="tool-sep" aria-hidden="true"></div>
+
+      <div class="tool-group" role="group" aria-label="File">
+        <button type="button" class="tbtn" data-action="export-json" aria-label="Export scene as JSON">Export JSON</button>
+        <button type="button" class="tbtn" data-action="import-json" aria-label="Import scene from JSON file">Import JSON</button>
+        <button type="button" class="tbtn" data-action="export-obj" aria-label="Export OBJ mesh">Export OBJ</button>
+        <input type="file" id="import-file" accept=".json,application/json" hidden aria-hidden="true" tabindex="-1">
+      </div>
+
+      <div class="tool-sep" aria-hidden="true"></div>
+
+      <div class="tool-group" role="group" aria-label="View">
+        <button type="button" class="tbtn" data-action="reset-cam" aria-label="Reset camera">Reset Cam</button>
+        <button type="button" class="tbtn" data-action="view-front" aria-label="Front view">Front</button>
+        <button type="button" class="tbtn" data-action="view-top" aria-label="Top view">Top</button>
+        <button type="button" class="tbtn" data-action="view-iso" aria-label="Isometric view">Iso</button>
+        <button type="button" class="tbtn" data-action="focus" aria-label="Focus selected (F)">Focus</button>
+        <button type="button" class="tbtn toggle active" data-action="toggle-grid" id="btn-grid" aria-label="Toggle grid and axes overlay" aria-pressed="true">Grid</button>
+      </div>
+
+      <div class="tool-spacer" aria-hidden="true"></div>
+
+      <button type="button" class="tbtn" data-action="help" id="btn-help" aria-label="Keyboard shortcuts (?)" title="Keyboard shortcuts (?)">? Shortcuts</button>
+    </header>
+
+    <div id="main">
+      <aside id="outliner" class="panel" aria-label="Scene outliner">
+        <div class="panel-head">
+          <h2>Outliner</h2>
+          <span id="object-count" class="badge" aria-label="Object count">0 objects</span>
+          <button type="button" class="drawer-close" data-action="close-drawer" data-panel="outliner" aria-label="Close outliner panel">&times;</button>
+        </div>
+        <ul id="outliner-list" class="outliner-list" aria-label="Scene objects"></ul>
+        <div id="outliner-empty" class="panel-empty">Scene is empty.<br>Add a primitive from the toolbar to get started.</div>
+      </aside>
+
+      <div id="viewport-wrap">
+        <canvas id="viewport" aria-label="3D viewport. Drag to orbit, right-drag or shift-drag to pan, scroll to zoom, click objects to select them." tabindex="0"></canvas>
+
+        <div id="gizmo-toolbar" role="group" aria-label="Transform mode">
+          <button type="button" class="vbtn active" data-mode="translate" id="mode-translate" aria-label="Translate mode (W)" title="Translate (W)">Move</button>
+          <button type="button" class="vbtn" data-mode="rotate" id="mode-rotate" aria-label="Rotate mode (E)" title="Rotate (E)">Rotate</button>
+          <button type="button" class="vbtn" data-mode="scale" id="mode-scale" aria-label="Scale mode (R)" title="Scale (R)">Scale</button>
+        </div>
+
+        <div id="scene-settings" role="group" aria-label="Scene settings">
+          <div class="set-row">
+            <label for="set-shadows">Shadows</label>
+            <input type="checkbox" id="set-shadows" checked aria-label="Toggle shadows">
+          </div>
+          <div class="set-row">
+            <label for="set-light">Light</label>
+            <input type="range" id="set-light" min="0" max="3" step="0.05" value="1.15" aria-label="Light intensity">
+          </div>
+          <div class="set-row">
+            <label for="set-bg">BG</label>
+            <input type="color" id="set-bg" value="#191d24" aria-label="Background color">
+          </div>
+        </div>
+
+        <div id="empty-hint" hidden>
+          <div class="hint-card">
+            <p class="hint-title">Your scene is empty</p>
+            <p>Add a primitive from the toolbar above &mdash; try <strong>+ Box</strong> to get started.</p>
+          </div>
+        </div>
+
+        <div id="webgl-fallback" hidden>
+          <div class="hint-card">
+            <p class="hint-title">WebGL is not available</p>
+            <p>Forge 3D needs WebGL to render 3D content. Please use a browser with WebGL enabled (and make sure hardware acceleration is on), then reload this page.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside id="inspector" class="panel" aria-label="Inspector">
+        <div class="panel-head">
+          <h2>Inspector</h2>
+          <button type="button" class="drawer-close" data-action="close-drawer" data-panel="inspector" aria-label="Close inspector panel">&times;</button>
+        </div>
+
+        <div id="inspector-empty" class="panel-empty">
+          <p class="hint-title">Nothing selected</p>
+          <p>Click an object in the viewport, or pick one in the outliner, to edit its transform and material here.</p>
+        </div>
+
+        <div id="inspector-body" hidden>
+          <div class="field">
+            <label for="ins-name">Name</label>
+            <input type="text" id="ins-name" autocomplete="off" spellcheck="false" aria-label="Object name">
+          </div>
+
+          <div class="field">
+            <label for="ins-color">Color</label>
+            <input type="color" id="ins-color" aria-label="Object color">
+          </div>
+
+          <fieldset class="field-group">
+            <legend>Position</legend>
+            <div class="vec3">
+              <label class="sr-only" for="ins-px">Position X</label>
+              <input type="number" id="ins-px" step="0.1" aria-label="Position X" data-tf="px">
+              <label class="sr-only" for="ins-py">Position Y</label>
+              <input type="number" id="ins-py" step="0.1" aria-label="Position Y" data-tf="py">
+              <label class="sr-only" for="ins-pz">Position Z</label>
+              <input type="number" id="ins-pz" step="0.1" aria-label="Position Z" data-tf="pz">
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend>Rotation &deg;</legend>
+            <div class="vec3">
+              <label class="sr-only" for="ins-rx">Rotation X (degrees)</label>
+              <input type="number" id="ins-rx" step="5" aria-label="Rotation X in degrees" data-tf="rx">
+              <label class="sr-only" for="ins-ry">Rotation Y (degrees)</label>
+              <input type="number" id="ins-ry" step="5" aria-label="Rotation Y in degrees" data-tf="ry">
+              <label class="sr-only" for="ins-rz">Rotation Z (degrees)</label>
+              <input type="number" id="ins-rz" step="5" aria-label="Rotation Z in degrees" data-tf="rz">
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend>Scale</legend>
+            <div class="vec3">
+              <label class="sr-only" for="ins-sx">Scale X</label>
+              <input type="number" id="ins-sx" step="0.1" min="0.01" aria-label="Scale X (minimum 0.01)" data-tf="sx">
+              <label class="sr-only" for="ins-sy">Scale Y</label>
+              <input type="number" id="ins-sy" step="0.1" min="0.01" aria-label="Scale Y (minimum 0.01)" data-tf="sy">
+              <label class="sr-only" for="ins-sz">Scale Z</label>
+              <input type="number" id="ins-sz" step="0.1" min="0.01" aria-label="Scale Z (minimum 0.01)" data-tf="sz">
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend>Material</legend>
+            <div class="slider-row">
+              <label for="ins-metal">Metalness</label>
+              <input type="range" id="ins-metal" min="0" max="1" step="0.01" value="0.1" aria-label="Metalness">
+              <span id="ins-metal-val" class="slider-val">0.10</span>
+            </div>
+            <div class="slider-row">
+              <label for="ins-rough">Roughness</label>
+              <input type="range" id="ins-rough" min="0" max="1" step="0.01" value="0.6" aria-label="Roughness">
+              <span id="ins-rough-val" class="slider-val">0.60</span>
+            </div>
+            <div class="slider-row">
+              <label for="ins-opacity">Opacity</label>
+              <input type="range" id="ins-opacity" min="0.05" max="1" step="0.01" value="1" aria-label="Opacity">
+              <span id="ins-opacity-val" class="slider-val">1.00</span>
+            </div>
+            <div class="field" style="margin-bottom:8px">
+              <label for="ins-emissive">Glow color (emissive)</label>
+              <input type="color" id="ins-emissive" value="#000000" aria-label="Emissive color">
+            </div>
+            <div class="check-row">
+              <input type="checkbox" id="ins-wire" aria-label="Wireframe">
+              <label for="ins-wire">Wireframe</label>
+            </div>
+          </fieldset>
+        </div>
+      </aside>
+    </div>
+
+    <footer id="statusbar">
+      <span id="status-hint">Drag to orbit &middot; Right-drag / Shift-drag to pan &middot; Scroll to zoom</span>
+      <span id="status-msg" role="status" aria-live="polite"></span>
+    </footer>
+
+    <nav id="drawer-tabs" aria-label="Panels">
+      <button type="button" class="dtab" data-action="toggle-drawer" data-panel="outliner" aria-label="Show outliner panel">Outliner</button>
+      <button type="button" class="dtab" data-action="toggle-drawer" data-panel="inspector" aria-label="Show inspector panel">Inspector</button>
+    </nav>
+  </div>
+
+  <div id="toast-stack" aria-live="polite" aria-label="Notifications"></div>
+
+  <div id="modal-overlay" hidden>
+    <div id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <h3 id="modal-title"></h3>
+        <button type="button" id="modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <div id="modal-body"></div>
+      <div id="modal-actions"></div>
+    </div>
+  </div>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="js/artwork-embedded.js"></script>
+  <script src="js/orbit.js"></script>
+  <script src="js/gizmo.js"></script>
+  <script src="js/objexport.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

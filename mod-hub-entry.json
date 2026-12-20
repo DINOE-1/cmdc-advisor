@@ -1,0 +1,12 @@
+{
+	"name": "cmd-mod-advisor",
+	"source": "cmd-mod-advisor",
+	"npm": "cmd-mod-advisor",
+	"description": "Advisor sub-agent preset: consult a stronger reviewer model with the full conversation, with /advisor model and /advisor effort controls.",
+	"author": {
+		"name": "DINOE",
+		"github": "https://github.com/DINOE-1"
+	},
+	"kinds": ["command", "hook", "flag"],
+	"tags": ["advisor", "subagent", "review"]
+}

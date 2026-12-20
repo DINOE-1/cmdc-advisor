@@ -1,0 +1,6475 @@
+{
+  "app": "forge3d",
+  "version": 1,
+  "selectedId": null,
+  "settings": {
+    "background": "#3b4a6b",
+    "lightIntensity": 1.5,
+    "shadows": true,
+    "gridVisible": false,
+    "showFloor": false,
+    "sunColor": "#ffb168",
+    "skyColor": "#7b8bb8",
+    "groundColor": "#4a3a32",
+    "sunPosition": [
+      -24,
+      12,
+      -30
+    ],
+    "fogDensity": 0.009
+  },
+  "camera": {
+    "theta": 0.55,
+    "phi": 1.1,
+    "radius": 26,
+    "target": [
+      0,
+      2.9,
+      0
+    ]
+  },
+  "objects": [
+    {
+      "id": "a001",
+      "name": "Sea",
+      "type": "sea",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.08,
+      "roughness": 0.42,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": true
+    },
+    {
+      "id": "a002",
+      "name": "Shore Foam Inner",
+      "type": "ring",
+      "position": [
+        0,
+        0.07,
+        0
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        7.2,
+        1,
+        6.8
+      ],
+      "color": "#eef7f5",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 0.65,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "renderOrder": 5
+    },
+    {
+      "id": "a003",
+      "name": "Shore Foam Outer",
+      "type": "ring",
+      "position": [
+        0.2,
+        0.05,
+        0.2
+      ],
+      "rotation": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        9.6,
+        1,
+        9
+      ],
+      "color": "#e6f3f2",
+      "metalness": 0.1,
+      "roughness": 0.65,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 0.32,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "renderOrder": 5
+    },
+    {
+      "id": "a004",
+      "name": "Beach Foam",
+      "type": "ring",
+      "position": [
+        3,
+        0.05,
+        7.8
+      ],
+      "rotation": [
+        0,
+        0.2,
+        0
+      ],
+      "scale": [
+        3.8,
+        1,
+        2.2
+      ],
+      "color": "#eef7f5",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 0.5,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "renderOrder": 5
+    },
+    {
+      "id": "a005",
+      "name": "Island Core Rock",
+      "type": "rock",
+      "position": [
+        0.1,
+        0.9,
+        0.1
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        6.4,
+        1.15,
+        5.4
+      ],
+      "color": "#5a4c3f",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 1,
+      "amp": 0.3,
+      "detail": 3
+    },
+    {
+      "id": "a006",
+      "name": "Island Cliff Body",
+      "type": "cylinder",
+      "position": [
+        -0.3,
+        1,
+        -0.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        6.6,
+        1.09,
+        6.2
+      ],
+      "color": "#7c6b56",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 48,
+      "rTop": 0.985
+    },
+    {
+      "id": "a007",
+      "name": "Cliff Rock North",
+      "type": "rock",
+      "position": [
+        1.2,
+        0.82,
+        -5.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        2.6,
+        1.3,
+        2
+      ],
+      "color": "#6f6a62",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 21,
+      "amp": 0.34,
+      "detail": 2
+    },
+    {
+      "id": "a008",
+      "name": "Cliff Rock East",
+      "type": "rock",
+      "position": [
+        5.9,
+        1.05,
+        1.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        2.2,
+        1.2,
+        1.9
+      ],
+      "color": "#7c6b56",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 22,
+      "amp": 0.34,
+      "detail": 2
+    },
+    {
+      "id": "a009",
+      "name": "Cliff Rock South",
+      "type": "rock",
+      "position": [
+        0.4,
+        0.55,
+        5.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        2.4,
+        1.2,
+        2
+      ],
+      "color": "#6f6a62",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 23,
+      "amp": 0.34,
+      "detail": 2
+    },
+    {
+      "id": "a010",
+      "name": "Cliff Rock West",
+      "type": "rock",
+      "position": [
+        -5.7,
+        0.99,
+        -0.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        2,
+        1.3,
+        1.8
+      ],
+      "color": "#5a4c3f",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 24,
+      "amp": 0.34,
+      "detail": 2
+    },
+    {
+      "id": "a011",
+      "name": "Cliff Rock Southwest",
+      "type": "rock",
+      "position": [
+        -4.3,
+        0.44,
+        4.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.9,
+        1,
+        1.7
+      ],
+      "color": "#7c6b56",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 25,
+      "amp": 0.34,
+      "detail": 2
+    },
+    {
+      "id": "a012",
+      "name": "Island Grass Plateau",
+      "type": "cylinder",
+      "position": [
+        0.1,
+        2.42,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0.2,
+        0
+      ],
+      "scale": [
+        6.4,
+        0.25,
+        5.4
+      ],
+      "color": "#5f8f4c",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 44,
+      "rTop": 0.92
+    },
+    {
+      "id": "a013",
+      "name": "Island Dirt Ring",
+      "type": "cylinder",
+      "position": [
+        0.1,
+        2.2,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0.2,
+        0
+      ],
+      "scale": [
+        6.55,
+        0.11,
+        5.6
+      ],
+      "color": "#8a6a4c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 44,
+      "rTop": 0.97
+    },
+    {
+      "id": "a014",
+      "name": "Cottage Terrace",
+      "type": "cylinder",
+      "position": [
+        3.2,
+        2.6,
+        1
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        2.95,
+        0.2,
+        2.45
+      ],
+      "color": "#4c7740",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 36,
+      "rTop": 0.94
+    },
+    {
+      "id": "a015",
+      "name": "Lighthouse Knoll",
+      "type": "rock",
+      "position": [
+        -2.3,
+        2.5,
+        -1.9
+      ],
+      "rotation": [
+        0,
+        0.6,
+        0
+      ],
+      "scale": [
+        3,
+        0.85,
+        2.7
+      ],
+      "color": "#6f6a62",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 5,
+      "amp": 0.2,
+      "detail": 3
+    },
+    {
+      "id": "a016",
+      "name": "Rock A",
+      "type": "rock",
+      "position": [
+        4.6,
+        3.26,
+        -0.4
+      ],
+      "rotation": [
+        0,
+        0.8,
+        0
+      ],
+      "scale": [
+        1.1,
+        0.7,
+        0.9
+      ],
+      "color": "#6f6a62",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 31,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a017",
+      "name": "Rock B",
+      "type": "rock",
+      "position": [
+        -4.4,
+        3.14,
+        1.8
+      ],
+      "rotation": [
+        0,
+        2.1,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.55,
+        0.7
+      ],
+      "color": "#7c6b56",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 32,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a018",
+      "name": "Rock C",
+      "type": "rock",
+      "position": [
+        -0.6,
+        3.04,
+        -4
+      ],
+      "rotation": [
+        0,
+        4,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.5,
+        0.6
+      ],
+      "color": "#6f6a62",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 33,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a019",
+      "name": "Rock D",
+      "type": "rock",
+      "position": [
+        1,
+        2.96,
+        3.6
+      ],
+      "rotation": [
+        0,
+        1.2,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.4,
+        0.55
+      ],
+      "color": "#7c6b56",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 34,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a020",
+      "name": "Beach Slope",
+      "type": "rock",
+      "position": [
+        2.6,
+        1.25,
+        4.9
+      ],
+      "rotation": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        3,
+        1.3,
+        2.6
+      ],
+      "color": "#8a6a4c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 41,
+      "amp": 0.15,
+      "detail": 3
+    },
+    {
+      "id": "a021",
+      "name": "Beach Sand",
+      "type": "cylinder",
+      "position": [
+        2.7,
+        0.26,
+        6.9
+      ],
+      "rotation": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        3,
+        0.15,
+        2.2
+      ],
+      "color": "#d9c491",
+      "metalness": 0.1,
+      "roughness": 0.95,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 30,
+      "rTop": 0.8
+    },
+    {
+      "id": "a022",
+      "name": "Beach Rock",
+      "type": "rock",
+      "position": [
+        0.2,
+        0.48,
+        7
+      ],
+      "rotation": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        1.5,
+        0.8,
+        1.2
+      ],
+      "color": "#4c443c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 42,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a023",
+      "name": "Shore Rock NW",
+      "type": "rock",
+      "position": [
+        -5.2,
+        0.75,
+        -4.4
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        2,
+        1.2,
+        1.6
+      ],
+      "color": "#4c443c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 43,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a024",
+      "name": "Shore Rock N",
+      "type": "rock",
+      "position": [
+        2.8,
+        0.5,
+        -6.2
+      ],
+      "rotation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        1.6,
+        1,
+        1.3
+      ],
+      "color": "#5a4c3f",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 44,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a025",
+      "name": "Shore Rock SE",
+      "type": "rock",
+      "position": [
+        5.6,
+        0.55,
+        4.4
+      ],
+      "rotation": [
+        0,
+        4.2,
+        0
+      ],
+      "scale": [
+        1.4,
+        0.9,
+        1.2
+      ],
+      "color": "#4c443c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 45,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a026",
+      "name": "Shore Rock W",
+      "type": "rock",
+      "position": [
+        -6.6,
+        0.38,
+        1.6
+      ],
+      "rotation": [
+        0,
+        1,
+        0
+      ],
+      "scale": [
+        1.2,
+        0.8,
+        1.1
+      ],
+      "color": "#5a4c3f",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 46,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a027",
+      "name": "Sea Rock A",
+      "type": "rock",
+      "position": [
+        -8.6,
+        0.19,
+        4.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.7,
+        0.8
+      ],
+      "color": "#4c443c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 51,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a028",
+      "name": "Sea Rock B",
+      "type": "rock",
+      "position": [
+        8.4,
+        0,
+        -5.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.5,
+        0.6
+      ],
+      "color": "#4c443c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 52,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a029",
+      "name": "Sea Rock C",
+      "type": "rock",
+      "position": [
+        9.8,
+        0.01,
+        2.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.45,
+        0.55
+      ],
+      "color": "#5a4c3f",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 53,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a030",
+      "name": "Lighthouse Foundation Plinth",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        3.19,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1.66,
+        0.26,
+        1.66
+      ],
+      "color": "#8d8579",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 26
+    },
+    {
+      "id": "a031",
+      "name": "Lighthouse Foundation Ring",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        3.41,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1.5,
+        0.05,
+        1.5
+      ],
+      "color": "#6b655c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 26
+    },
+    {
+      "id": "a032",
+      "name": "Lighthouse Band 1 (White)",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        3.94,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1.52,
+        0.43,
+        1.52
+      ],
+      "color": "#f4eee0",
+      "metalness": 0.1,
+      "roughness": 0.62,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 26,
+      "rTop": 0.938095238095238
+    },
+    {
+      "id": "a033",
+      "name": "Lighthouse Band 2 (Red)",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        4.89,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1.43,
+        0.43,
+        1.43
+      ],
+      "color": "#cf4436",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 26,
+      "rTop": 0.934010152284264
+    },
+    {
+      "id": "a034",
+      "name": "Lighthouse Band 3 (White)",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        5.84,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1.33,
+        0.43,
+        1.33
+      ],
+      "color": "#f4eee0",
+      "metalness": 0.1,
+      "roughness": 0.62,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 26,
+      "rTop": 0.9293478260869567
+    },
+    {
+      "id": "a035",
+      "name": "Lighthouse Band 4 (Red)",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        6.79,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1.24,
+        0.43,
+        1.24
+      ],
+      "color": "#cf4436",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 26,
+      "rTop": 0.9239766081871345
+    },
+    {
+      "id": "a036",
+      "name": "Lighthouse Band 5 (White)",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        7.74,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1.15,
+        0.43,
+        1.15
+      ],
+      "color": "#f4eee0",
+      "metalness": 0.1,
+      "roughness": 0.62,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 26,
+      "rTop": 0.9177215189873417
+    },
+    {
+      "id": "a037",
+      "name": "Lighthouse Band 6 (Red)",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        8.68,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1.06,
+        0.43,
+        1.06
+      ],
+      "color": "#cf4436",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 26,
+      "rTop": 0.9103448275862069
+    },
+    {
+      "id": "a038",
+      "name": "Lighthouse Band 7 (White)",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        9.63,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.96,
+        0.43,
+        0.96
+      ],
+      "color": "#f4eee0",
+      "metalness": 0.1,
+      "roughness": 0.62,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 26,
+      "rTop": 0.9015151515151515
+    },
+    {
+      "id": "a039",
+      "name": "Lighthouse Door Frame",
+      "type": "box",
+      "position": [
+        -2.59,
+        3.96,
+        -0.78
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.34,
+        0.55,
+        0.03
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a040",
+      "name": "Lighthouse Door",
+      "type": "box",
+      "position": [
+        -2.59,
+        3.94,
+        -0.73
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.27,
+        0.5,
+        0.03
+      ],
+      "color": "#7a4a35",
+      "metalness": 0.1,
+      "roughness": 0.7,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a041",
+      "name": "Lighthouse Door Knob",
+      "type": "sphere",
+      "position": [
+        -2.5,
+        3.91,
+        -0.68
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.04,
+        0.03
+      ],
+      "color": "#d9b23a",
+      "metalness": 0.85,
+      "roughness": 0.35,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a042",
+      "name": "Lighthouse Step Lower",
+      "type": "box",
+      "position": [
+        -2.59,
+        3.11,
+        -0.18
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.44,
+        0.11,
+        0.3
+      ],
+      "color": "#8d8579",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a043",
+      "name": "Lighthouse Step Upper",
+      "type": "box",
+      "position": [
+        -2.59,
+        3.29,
+        -0.38
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.1,
+        0.26
+      ],
+      "color": "#8d8579",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a044",
+      "name": "Lighthouse Window Frame 1",
+      "type": "box",
+      "position": [
+        -3.64,
+        4.91,
+        -1.32
+      ],
+      "rotation": [
+        0,
+        1.2,
+        0
+      ],
+      "scale": [
+        0.24,
+        0.32,
+        0.04
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.1,
+      "roughness": 0.7,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a045",
+      "name": "Lighthouse Window 1",
+      "type": "box",
+      "position": [
+        -3.65,
+        4.91,
+        -1.31
+      ],
+      "rotation": [
+        0,
+        1.2,
+        0
+      ],
+      "scale": [
+        0.17,
+        0.24,
+        0.04
+      ],
+      "color": "#2a2e35",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#ffcf7f",
+      "glow": 1.1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a046",
+      "name": "Lighthouse Window Frame 2",
+      "type": "box",
+      "position": [
+        -2.59,
+        6.61,
+        -1.01
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.24,
+        0.32,
+        0.04
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.1,
+      "roughness": 0.7,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a047",
+      "name": "Lighthouse Window 2",
+      "type": "box",
+      "position": [
+        -2.59,
+        6.61,
+        -0.99
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.17,
+        0.24,
+        0.04
+      ],
+      "color": "#2a2e35",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#ffcf7f",
+      "glow": 1.1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a048",
+      "name": "Lighthouse Window Frame 3",
+      "type": "box",
+      "position": [
+        -1.81,
+        8.31,
+        -1.54
+      ],
+      "rotation": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        0.24,
+        0.32,
+        0.04
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.1,
+      "roughness": 0.7,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a049",
+      "name": "Lighthouse Window 3",
+      "type": "box",
+      "position": [
+        -1.8,
+        8.31,
+        -1.53
+      ],
+      "rotation": [
+        0,
+        -0.6,
+        0
+      ],
+      "scale": [
+        0.17,
+        0.24,
+        0.04
+      ],
+      "color": "#2a2e35",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#ffcf7f",
+      "glow": 1.1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a050",
+      "name": "Lighthouse Gallery Corbel",
+      "type": "torus",
+      "position": [
+        -2.6,
+        10.05,
+        -2.2
+      ],
+      "rotation": [
+        90,
+        0,
+        -0.3
+      ],
+      "scale": [
+        1.06,
+        1.06,
+        1.06
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 32
+    },
+    {
+      "id": "a051",
+      "name": "Lighthouse Gallery Deck",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        10.19,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        1.32,
+        0.08,
+        1.32
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 30
+    },
+    {
+      "id": "a052",
+      "name": "Lighthouse Railing Post 1",
+      "type": "cylinder",
+      "position": [
+        -2.59,
+        10.66,
+        -1
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a053",
+      "name": "Lighthouse Railing Post 2",
+      "type": "cylinder",
+      "position": [
+        -1.99,
+        10.66,
+        -1.16
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a054",
+      "name": "Lighthouse Railing Post 3",
+      "type": "cylinder",
+      "position": [
+        -1.56,
+        10.66,
+        -1.61
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a055",
+      "name": "Lighthouse Railing Post 4",
+      "type": "cylinder",
+      "position": [
+        -1.4,
+        10.66,
+        -2.21
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a056",
+      "name": "Lighthouse Railing Post 5",
+      "type": "cylinder",
+      "position": [
+        -1.56,
+        10.66,
+        -2.81
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a057",
+      "name": "Lighthouse Railing Post 6",
+      "type": "cylinder",
+      "position": [
+        -2.01,
+        10.66,
+        -3.24
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a058",
+      "name": "Lighthouse Railing Post 7",
+      "type": "cylinder",
+      "position": [
+        -2.61,
+        10.66,
+        -3.4
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a059",
+      "name": "Lighthouse Railing Post 8",
+      "type": "cylinder",
+      "position": [
+        -3.21,
+        10.66,
+        -3.24
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a060",
+      "name": "Lighthouse Railing Post 9",
+      "type": "cylinder",
+      "position": [
+        -3.64,
+        10.66,
+        -2.79
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a061",
+      "name": "Lighthouse Railing Post 10",
+      "type": "cylinder",
+      "position": [
+        -3.8,
+        10.66,
+        -2.19
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a062",
+      "name": "Lighthouse Railing Post 11",
+      "type": "cylinder",
+      "position": [
+        -3.64,
+        10.66,
+        -1.59
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a063",
+      "name": "Lighthouse Railing Post 12",
+      "type": "cylinder",
+      "position": [
+        -3.19,
+        10.66,
+        -1.16
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.28,
+        0.05
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a064",
+      "name": "Lighthouse Railing Top Rail",
+      "type": "torus",
+      "position": [
+        -2.6,
+        10.96,
+        -2.2
+      ],
+      "rotation": [
+        90,
+        0,
+        -0.3
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "segments": 40
+    },
+    {
+      "id": "a065",
+      "name": "Lighthouse Railing Mid Rail",
+      "type": "torus",
+      "position": [
+        -2.6,
+        10.68,
+        -2.2
+      ],
+      "rotation": [
+        90,
+        0,
+        -0.3
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "color": "#d8d4c8",
+      "metalness": 0.1,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "segments": 40
+    },
+    {
+      "id": "a066",
+      "name": "Lighthouse Lifebuoy",
+      "type": "torus",
+      "position": [
+        -2.01,
+        10.68,
+        -1.15
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.17,
+        0.17,
+        0.17
+      ],
+      "color": "#f2f2ee",
+      "metalness": 0.1,
+      "roughness": 0.7,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 28
+    },
+    {
+      "id": "a067",
+      "name": "Lighthouse Lifebuoy Band 1",
+      "type": "box",
+      "position": [
+        -2.01,
+        10.8,
+        -1.12
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.06,
+        0.03,
+        0.02
+      ],
+      "color": "#d64840",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a068",
+      "name": "Lighthouse Lifebuoy Band 2",
+      "type": "box",
+      "position": [
+        -2.01,
+        10.58,
+        -1.12
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.06,
+        0.03,
+        0.02
+      ],
+      "color": "#d64840",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a069",
+      "name": "Lantern Base Ring",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        11.08,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.07,
+        0.8
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 24
+    },
+    {
+      "id": "a070",
+      "name": "Lantern Glass",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        11.57,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.68,
+        0.39,
+        0.68
+      ],
+      "color": "#cfd8e0",
+      "metalness": 0.1,
+      "roughness": 0.15,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 0.42,
+      "emissive": "#ffb54d",
+      "glow": 2,
+      "flat": false,
+      "doubleSide": true,
+      "renderOrder": 20
+    },
+    {
+      "id": "a071",
+      "name": "Lantern Mullion 1",
+      "type": "cylinder",
+      "position": [
+        -2.26,
+        11.57,
+        -1.61
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.21,
+        0.03
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.5,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 6
+    },
+    {
+      "id": "a072",
+      "name": "Lantern Mullion 2",
+      "type": "cylinder",
+      "position": [
+        -1.92,
+        11.57,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.21,
+        0.03
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.5,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 6
+    },
+    {
+      "id": "a073",
+      "name": "Lantern Mullion 3",
+      "type": "cylinder",
+      "position": [
+        -2.26,
+        11.57,
+        -2.79
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.21,
+        0.03
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.5,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 6
+    },
+    {
+      "id": "a074",
+      "name": "Lantern Mullion 4",
+      "type": "cylinder",
+      "position": [
+        -2.94,
+        11.57,
+        -2.79
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.21,
+        0.03
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.5,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 6
+    },
+    {
+      "id": "a075",
+      "name": "Lantern Mullion 5",
+      "type": "cylinder",
+      "position": [
+        -3.28,
+        11.57,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.21,
+        0.03
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.5,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 6
+    },
+    {
+      "id": "a076",
+      "name": "Lantern Mullion 6",
+      "type": "cylinder",
+      "position": [
+        -2.94,
+        11.57,
+        -1.61
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.21,
+        0.03
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.5,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 6
+    },
+    {
+      "id": "a077",
+      "name": "Lantern Lamp",
+      "type": "sphere",
+      "position": [
+        -2.6,
+        11.57,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.34,
+        0.34,
+        0.34
+      ],
+      "color": "#ffe9b0",
+      "metalness": 0.1,
+      "roughness": 0.4,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#fff3c4",
+      "glow": 3.2,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a078",
+      "name": "Lantern Cap Ring",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        12.02,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.74,
+        0.05,
+        0.74
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 24
+    },
+    {
+      "id": "a079",
+      "name": "Lantern Roof",
+      "type": "cone",
+      "position": [
+        -2.6,
+        12.4,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.34,
+        0.78
+      ],
+      "color": "#cf4436",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "segments": 24
+    },
+    {
+      "id": "a080",
+      "name": "Lantern Finial Rod",
+      "type": "cylinder",
+      "position": [
+        -2.6,
+        12.85,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.14,
+        0.03
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.5,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 6
+    },
+    {
+      "id": "a081",
+      "name": "Lantern Finial Ball",
+      "type": "sphere",
+      "position": [
+        -2.6,
+        13.01,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "color": "#d9b23a",
+      "metalness": 0.8,
+      "roughness": 0.35,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a082",
+      "name": "Lighthouse Beam Port",
+      "type": "beam",
+      "position": [
+        -2.6,
+        11.57,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        2.4,
+        2.4,
+        5
+      ],
+      "color": "#ffe2b0",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 0.16,
+      "emissive": "#ffd9a0",
+      "glow": 2,
+      "flat": false,
+      "doubleSide": false,
+      "renderOrder": 30
+    },
+    {
+      "id": "a083",
+      "name": "Lighthouse Beam Starboard",
+      "type": "beam",
+      "position": [
+        -2.6,
+        11.57,
+        -2.2
+      ],
+      "rotation": [
+        0,
+        -0.4,
+        0
+      ],
+      "scale": [
+        2.4,
+        2.4,
+        5
+      ],
+      "color": "#ffe2b0",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 0.16,
+      "emissive": "#ffd9a0",
+      "glow": 2,
+      "flat": false,
+      "doubleSide": false,
+      "renderOrder": 30
+    },
+    {
+      "id": "a084",
+      "name": "Cottage Foundation",
+      "type": "box",
+      "position": [
+        3.2,
+        2.96,
+        1
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        1.5,
+        0.14,
+        1.13
+      ],
+      "color": "#8d8579",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a085",
+      "name": "Cottage Walls",
+      "type": "box",
+      "position": [
+        3.2,
+        3.82,
+        1
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        1.32,
+        0.68,
+        0.96
+      ],
+      "color": "#e9dcc2",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a086",
+      "name": "Cottage Corner Timber 1",
+      "type": "box",
+      "position": [
+        2.54,
+        3.82,
+        0.53
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.07,
+        0.68,
+        0.07
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a087",
+      "name": "Cottage Corner Timber 2",
+      "type": "box",
+      "position": [
+        3.85,
+        3.82,
+        0.52
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.07,
+        0.68,
+        0.07
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a088",
+      "name": "Cottage Corner Timber 3",
+      "type": "box",
+      "position": [
+        2.55,
+        3.82,
+        1.48
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.07,
+        0.68,
+        0.07
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a089",
+      "name": "Cottage Corner Timber 4",
+      "type": "box",
+      "position": [
+        3.86,
+        3.82,
+        1.47
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.07,
+        0.68,
+        0.07
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a090",
+      "name": "Cottage Roof",
+      "type": "pyramid",
+      "position": [
+        3.2,
+        4.8,
+        1
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        2,
+        0.92,
+        1.5
+      ],
+      "color": "#b4573e",
+      "metalness": 0.1,
+      "roughness": 0.75,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "segments": 4
+    },
+    {
+      "id": "a091",
+      "name": "Cottage Roof Eave",
+      "type": "pyramid",
+      "position": [
+        3.2,
+        4.58,
+        1
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        2.06,
+        0.24,
+        1.56
+      ],
+      "color": "#8f4632",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "segments": 4
+    },
+    {
+      "id": "a092",
+      "name": "Cottage Chimney",
+      "type": "box",
+      "position": [
+        3.82,
+        5.1,
+        0.74
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.19,
+        0.5,
+        0.19
+      ],
+      "color": "#9c5544",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a093",
+      "name": "Cottage Chimney Cap",
+      "type": "box",
+      "position": [
+        3.82,
+        5.38,
+        0.74
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.25,
+        0.06,
+        0.25
+      ],
+      "color": "#6b655c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a094",
+      "name": "Chimney Smoke 1",
+      "type": "sphere",
+      "position": [
+        3.88,
+        5.6,
+        0.67
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.14,
+        0.12,
+        0.14
+      ],
+      "color": "#d8d5de",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 0.55,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "renderOrder": 15
+    },
+    {
+      "id": "a095",
+      "name": "Chimney Smoke 2",
+      "type": "sphere",
+      "position": [
+        4,
+        5.87,
+        0.55
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.19,
+        0.16,
+        0.19
+      ],
+      "color": "#d8d5de",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 0.4,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "renderOrder": 15
+    },
+    {
+      "id": "a096",
+      "name": "Chimney Smoke 3",
+      "type": "sphere",
+      "position": [
+        4.16,
+        6.22,
+        0.41
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.25,
+        0.2,
+        0.25
+      ],
+      "color": "#d8d5de",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 0.28,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "renderOrder": 15
+    },
+    {
+      "id": "a097",
+      "name": "Cottage Door Frame",
+      "type": "box",
+      "position": [
+        2.78,
+        3.57,
+        1.47
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.31,
+        0.52,
+        0.03
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a098",
+      "name": "Cottage Door",
+      "type": "box",
+      "position": [
+        2.78,
+        3.55,
+        1.5
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.26,
+        0.48,
+        0.03
+      ],
+      "color": "#7a4a35",
+      "metalness": 0.1,
+      "roughness": 0.7,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a099",
+      "name": "Cottage Door Knob",
+      "type": "sphere",
+      "position": [
+        2.89,
+        3.54,
+        1.53
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.03,
+        0.03
+      ],
+      "color": "#d9b23a",
+      "metalness": 0.85,
+      "roughness": 0.35,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a100",
+      "name": "Cottage Door Step",
+      "type": "box",
+      "position": [
+        2.78,
+        3.26,
+        1.62
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.36,
+        0.08,
+        0.22
+      ],
+      "color": "#8d8579",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a101",
+      "name": "Cottage Porch Lantern Bracket",
+      "type": "box",
+      "position": [
+        2.48,
+        4.1,
+        1.51
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.03,
+        0.12
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a102",
+      "name": "Cottage Porch Lantern",
+      "type": "sphere",
+      "position": [
+        2.48,
+        4.02,
+        1.59
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "color": "#ffe9b0",
+      "metalness": 0.1,
+      "roughness": 0.4,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#ffcf7f",
+      "glow": 2,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a103",
+      "name": "Cottage Window Left Frame",
+      "type": "box",
+      "position": [
+        2.58,
+        3.87,
+        1.49
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.28,
+        0.28,
+        0.03
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a104",
+      "name": "Cottage Window Left Glass",
+      "type": "box",
+      "position": [
+        2.58,
+        3.87,
+        1.51
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.24,
+        0.24,
+        0.03
+      ],
+      "color": "#5a4632",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#ffcf7f",
+      "glow": 1.7,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a105",
+      "name": "Cottage Window Left Mullion H",
+      "type": "box",
+      "position": [
+        2.58,
+        3.87,
+        1.54
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.24,
+        0.03,
+        0.01
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a106",
+      "name": "Cottage Window Left Mullion V",
+      "type": "box",
+      "position": [
+        2.58,
+        3.87,
+        1.54
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.24,
+        0.01
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a107",
+      "name": "Cottage Window Right Frame",
+      "type": "box",
+      "position": [
+        3.62,
+        3.87,
+        1.49
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.28,
+        0.28,
+        0.03
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a108",
+      "name": "Cottage Window Right Glass",
+      "type": "box",
+      "position": [
+        3.62,
+        3.87,
+        1.51
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.24,
+        0.24,
+        0.03
+      ],
+      "color": "#5a4632",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#ffcf7f",
+      "glow": 1.7,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a109",
+      "name": "Cottage Window Right Mullion H",
+      "type": "box",
+      "position": [
+        3.62,
+        3.87,
+        1.53
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.24,
+        0.03,
+        0.01
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a110",
+      "name": "Cottage Window Right Mullion V",
+      "type": "box",
+      "position": [
+        3.62,
+        3.87,
+        1.53
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.03,
+        0.24,
+        0.01
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a111",
+      "name": "Cottage Window Side Frame",
+      "type": "box",
+      "position": [
+        3.88,
+        3.87,
+        0.79
+      ],
+      "rotation": [
+        -180,
+        89.6,
+        -180
+      ],
+      "scale": [
+        0.28,
+        0.28,
+        0.03
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a112",
+      "name": "Cottage Window Side Glass",
+      "type": "box",
+      "position": [
+        3.9,
+        3.87,
+        0.79
+      ],
+      "rotation": [
+        -180,
+        89.6,
+        -180
+      ],
+      "scale": [
+        0.24,
+        0.24,
+        0.03
+      ],
+      "color": "#5a4632",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#ffcf7f",
+      "glow": 1.7,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a113",
+      "name": "Cottage Window Side Mullion H",
+      "type": "box",
+      "position": [
+        3.92,
+        3.87,
+        0.79
+      ],
+      "rotation": [
+        -180,
+        89.6,
+        -180
+      ],
+      "scale": [
+        0.24,
+        0.03,
+        0.01
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a114",
+      "name": "Cottage Window Side Mullion V",
+      "type": "box",
+      "position": [
+        3.92,
+        3.87,
+        0.79
+      ],
+      "rotation": [
+        -180,
+        89.6,
+        -180
+      ],
+      "scale": [
+        0.03,
+        0.24,
+        0.01
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a115",
+      "name": "Path Stone 1",
+      "type": "rock",
+      "position": [
+        2.5,
+        2.78,
+        2.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.09,
+        0.38
+      ],
+      "color": "#6b655c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 61,
+      "amp": 0.08,
+      "detail": 1
+    },
+    {
+      "id": "a116",
+      "name": "Path Stone 2",
+      "type": "rock",
+      "position": [
+        2.2,
+        2.78,
+        2.75
+      ],
+      "rotation": [
+        0,
+        1.3,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.09,
+        0.38
+      ],
+      "color": "#8d8579",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 62,
+      "amp": 0.08,
+      "detail": 1
+    },
+    {
+      "id": "a117",
+      "name": "Path Stone 3",
+      "type": "rock",
+      "position": [
+        1.7,
+        2.78,
+        3.1
+      ],
+      "rotation": [
+        0,
+        2.6,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.09,
+        0.38
+      ],
+      "color": "#6b655c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 63,
+      "amp": 0.08,
+      "detail": 1
+    },
+    {
+      "id": "a118",
+      "name": "Path Stone 4",
+      "type": "rock",
+      "position": [
+        1.1,
+        2.78,
+        3.35
+      ],
+      "rotation": [
+        0,
+        3.9,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.09,
+        0.38
+      ],
+      "color": "#8d8579",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 64,
+      "amp": 0.08,
+      "detail": 1
+    },
+    {
+      "id": "a119",
+      "name": "Path Stone 5",
+      "type": "rock",
+      "position": [
+        0.4,
+        2.78,
+        3.4
+      ],
+      "rotation": [
+        0,
+        5.2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.09,
+        0.38
+      ],
+      "color": "#6b655c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 65,
+      "amp": 0.08,
+      "detail": 1
+    },
+    {
+      "id": "a120",
+      "name": "Path Stone 6",
+      "type": "rock",
+      "position": [
+        -0.4,
+        2.78,
+        3.3
+      ],
+      "rotation": [
+        0,
+        6.5,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.09,
+        0.38
+      ],
+      "color": "#8d8579",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 66,
+      "amp": 0.08,
+      "detail": 1
+    },
+    {
+      "id": "a121",
+      "name": "Path Stone 7",
+      "type": "rock",
+      "position": [
+        -1.2,
+        2.78,
+        3.1
+      ],
+      "rotation": [
+        0,
+        7.8,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.09,
+        0.38
+      ],
+      "color": "#6b655c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 67,
+      "amp": 0.08,
+      "detail": 1
+    },
+    {
+      "id": "a122",
+      "name": "Beach Step 1",
+      "type": "box",
+      "position": [
+        1.9,
+        2.42,
+        4.4
+      ],
+      "rotation": [
+        0,
+        -0.1,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.09,
+        0.42
+      ],
+      "color": "#6b655c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a123",
+      "name": "Beach Step 2",
+      "type": "box",
+      "position": [
+        1.85,
+        2,
+        4.9
+      ],
+      "rotation": [
+        0,
+        0.1,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.09,
+        0.42
+      ],
+      "color": "#8d8579",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a124",
+      "name": "Beach Step 3",
+      "type": "box",
+      "position": [
+        1.8,
+        1.6,
+        5.4
+      ],
+      "rotation": [
+        0,
+        -0.1,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.09,
+        0.42
+      ],
+      "color": "#6b655c",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a125",
+      "name": "Beach Step 4",
+      "type": "box",
+      "position": [
+        1.8,
+        1.2,
+        5.85
+      ],
+      "rotation": [
+        0,
+        0.1,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.09,
+        0.42
+      ],
+      "color": "#8d8579",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a126",
+      "name": "Fence Post 1",
+      "type": "cylinder",
+      "position": [
+        4.55,
+        3,
+        2.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.14,
+        0.05
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 7
+    },
+    {
+      "id": "a127",
+      "name": "Fence Post 2",
+      "type": "cylinder",
+      "position": [
+        4.95,
+        3,
+        2.85
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.14,
+        0.05
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 7
+    },
+    {
+      "id": "a128",
+      "name": "Fence Post 3",
+      "type": "cylinder",
+      "position": [
+        5.15,
+        3,
+        3.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.14,
+        0.05
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 7
+    },
+    {
+      "id": "a129",
+      "name": "Fence Rail Upper",
+      "type": "box",
+      "position": [
+        4.86,
+        3.18,
+        2.85
+      ],
+      "rotation": [
+        0,
+        1.2,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.04,
+        0.03
+      ],
+      "color": "#8a6642",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a130",
+      "name": "Fence Rail Lower",
+      "type": "box",
+      "position": [
+        4.85,
+        3.03,
+        2.85
+      ],
+      "rotation": [
+        0,
+        1.2,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.03,
+        0.03
+      ],
+      "color": "#8a6642",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a131",
+      "name": "Dock Plank 1",
+      "type": "box",
+      "position": [
+        1.79,
+        0.99,
+        7.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.05,
+        0.21
+      ],
+      "color": "#a17a4e",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a132",
+      "name": "Dock Plank 2",
+      "type": "box",
+      "position": [
+        1.82,
+        0.98,
+        7.55
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.05,
+        0.21
+      ],
+      "color": "#8a6642",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a133",
+      "name": "Dock Plank 3",
+      "type": "box",
+      "position": [
+        1.79,
+        0.98,
+        8.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.05,
+        0.21
+      ],
+      "color": "#a17a4e",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a134",
+      "name": "Dock Plank 4",
+      "type": "box",
+      "position": [
+        1.82,
+        0.99,
+        8.55
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.05,
+        0.21
+      ],
+      "color": "#8a6642",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a135",
+      "name": "Dock Plank 5",
+      "type": "box",
+      "position": [
+        1.79,
+        0.98,
+        9.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.05,
+        0.21
+      ],
+      "color": "#a17a4e",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a136",
+      "name": "Dock Plank 6",
+      "type": "box",
+      "position": [
+        1.82,
+        0.98,
+        9.55
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.05,
+        0.21
+      ],
+      "color": "#8a6642",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a137",
+      "name": "Dock Plank 7",
+      "type": "box",
+      "position": [
+        1.79,
+        0.99,
+        10.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.05,
+        0.21
+      ],
+      "color": "#a17a4e",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a138",
+      "name": "Dock Plank 8",
+      "type": "box",
+      "position": [
+        1.82,
+        0.98,
+        10.55
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.05,
+        0.21
+      ],
+      "color": "#8a6642",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a139",
+      "name": "Dock Plank 9",
+      "type": "box",
+      "position": [
+        1.79,
+        0.98,
+        11.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.05,
+        0.21
+      ],
+      "color": "#a17a4e",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a140",
+      "name": "Dock Plank 10",
+      "type": "box",
+      "position": [
+        1.82,
+        0.99,
+        11.55
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.05,
+        0.21
+      ],
+      "color": "#8a6642",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a141",
+      "name": "Dock Stringer Left",
+      "type": "box",
+      "position": [
+        1.08,
+        0.88,
+        9.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.06,
+        2.6
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a142",
+      "name": "Dock Stringer Right",
+      "type": "box",
+      "position": [
+        2.52,
+        0.88,
+        9.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.06,
+        2.6
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a143",
+      "name": "Dock Post L1",
+      "type": "cylinder",
+      "position": [
+        1.02,
+        0.08,
+        6.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.46,
+        0.09
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.95,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 9
+    },
+    {
+      "id": "a144",
+      "name": "Dock Post R1",
+      "type": "cylinder",
+      "position": [
+        2.58,
+        0.08,
+        6.9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.46,
+        0.09
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.95,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 9
+    },
+    {
+      "id": "a145",
+      "name": "Dock Post L2",
+      "type": "cylinder",
+      "position": [
+        1.02,
+        0.08,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.46,
+        0.09
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.95,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 9
+    },
+    {
+      "id": "a146",
+      "name": "Dock Post R2",
+      "type": "cylinder",
+      "position": [
+        2.58,
+        0.08,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.46,
+        0.09
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.95,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 9
+    },
+    {
+      "id": "a147",
+      "name": "Dock Post L3",
+      "type": "cylinder",
+      "position": [
+        1.02,
+        0.08,
+        9.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.46,
+        0.09
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.95,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 9
+    },
+    {
+      "id": "a148",
+      "name": "Dock Post R3",
+      "type": "cylinder",
+      "position": [
+        2.58,
+        0.08,
+        9.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.46,
+        0.09
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.95,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 9
+    },
+    {
+      "id": "a149",
+      "name": "Dock Post L4",
+      "type": "cylinder",
+      "position": [
+        1.02,
+        0.08,
+        10.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.46,
+        0.09
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.95,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 9
+    },
+    {
+      "id": "a150",
+      "name": "Dock Post R4",
+      "type": "cylinder",
+      "position": [
+        2.58,
+        0.08,
+        10.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.46,
+        0.09
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.95,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 9
+    },
+    {
+      "id": "a151",
+      "name": "Dock Post L5",
+      "type": "cylinder",
+      "position": [
+        1.02,
+        0.08,
+        11.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.46,
+        0.09
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.95,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 9
+    },
+    {
+      "id": "a152",
+      "name": "Dock Post R5",
+      "type": "cylinder",
+      "position": [
+        2.58,
+        0.08,
+        11.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.09,
+        0.46,
+        0.09
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.95,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 9
+    },
+    {
+      "id": "a153",
+      "name": "Dock Brace 1",
+      "type": "box",
+      "position": [
+        1.8,
+        0.55,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.82,
+        0.05,
+        0.07
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a154",
+      "name": "Dock Brace 2",
+      "type": "box",
+      "position": [
+        1.8,
+        0.55,
+        10.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.82,
+        0.05,
+        0.07
+      ],
+      "color": "#6e4f33",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a155",
+      "name": "Dock Bollard",
+      "type": "cylinder",
+      "position": [
+        2.25,
+        1.15,
+        11.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.11,
+        0.09,
+        0.11
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.5,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 14
+    },
+    {
+      "id": "a156",
+      "name": "Dock Bollard Cap",
+      "type": "cylinder",
+      "position": [
+        2.25,
+        1.24,
+        11.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.15,
+        0.03,
+        0.15
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.5,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 14
+    },
+    {
+      "id": "a157",
+      "name": "Dock Mooring Ring",
+      "type": "torus",
+      "position": [
+        1.02,
+        1.06,
+        10.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.5,
+      "roughness": 0.55,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "segments": 20
+    },
+    {
+      "id": "a158",
+      "name": "Dock Lamp Post",
+      "type": "cylinder",
+      "position": [
+        1.18,
+        1.8,
+        11.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.05,
+        0.4,
+        0.05
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 8
+    },
+    {
+      "id": "a159",
+      "name": "Dock Lamp Arm",
+      "type": "box",
+      "position": [
+        1.3,
+        2.52,
+        11.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.14,
+        0.03,
+        0.03
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a160",
+      "name": "Dock Lamp Housing",
+      "type": "box",
+      "position": [
+        1.42,
+        2.42,
+        11.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.1,
+        0.11,
+        0.1
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a161",
+      "name": "Dock Lamp Light",
+      "type": "sphere",
+      "position": [
+        1.42,
+        2.42,
+        11.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "color": "#ffe9b0",
+      "metalness": 0.1,
+      "roughness": 0.4,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#ffcf7f",
+      "glow": 2.2,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a162",
+      "name": "Dock Lamp Cap",
+      "type": "pyramid",
+      "position": [
+        1.42,
+        2.55,
+        11.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.17,
+        0.09,
+        0.17
+      ],
+      "color": "#3a3f47",
+      "metalness": 0.4,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "segments": 4
+    },
+    {
+      "id": "a163",
+      "name": "Crate 1",
+      "type": "box",
+      "position": [
+        1.45,
+        1.24,
+        10.8
+      ],
+      "rotation": [
+        0,
+        0.2,
+        0
+      ],
+      "scale": [
+        0.26,
+        0.26,
+        0.26
+      ],
+      "color": "#a17a4e",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a164",
+      "name": "Crate 2",
+      "type": "box",
+      "position": [
+        2.08,
+        1.22,
+        10.9
+      ],
+      "rotation": [
+        0,
+        -0.1,
+        0
+      ],
+      "scale": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "color": "#8a6642",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a165",
+      "name": "Barrel 1",
+      "type": "barrel",
+      "position": [
+        4.9,
+        3.09,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a166",
+      "name": "Barrel 2",
+      "type": "barrel",
+      "position": [
+        5.15,
+        3.06,
+        0.8
+      ],
+      "rotation": [
+        0,
+        -0.3,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a167",
+      "name": "Boat Hull",
+      "type": "boat",
+      "position": [
+        4.7,
+        0.18,
+        13.2
+      ],
+      "rotation": [
+        0,
+        0.6,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.75,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a168",
+      "name": "Boat Sail",
+      "type": "plane",
+      "position": [
+        4.8,
+        1.07,
+        13.22
+      ],
+      "rotation": [
+        -6,
+        8.6,
+        4.1
+      ],
+      "scale": [
+        0.31,
+        0.26,
+        0.26
+      ],
+      "color": "#f5f0e6",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a169",
+      "name": "Boat Pennant",
+      "type": "cone",
+      "position": [
+        4.8,
+        1.56,
+        13.22
+      ],
+      "rotation": [
+        0,
+        35.6,
+        -90
+      ],
+      "scale": [
+        0.08,
+        0.04,
+        0.04
+      ],
+      "color": "#d64840",
+      "metalness": 0.1,
+      "roughness": 0.8,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "segments": 4
+    },
+    {
+      "id": "a170",
+      "name": "Distant Boat Hull",
+      "type": "boat",
+      "position": [
+        -20,
+        0.12,
+        -13
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.75,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a171",
+      "name": "Distant Boat Sail",
+      "type": "plane",
+      "position": [
+        -19.92,
+        0.86,
+        -12.99
+      ],
+      "rotation": [
+        -6,
+        12.4,
+        4
+      ],
+      "scale": [
+        0.25,
+        0.21,
+        0.21
+      ],
+      "color": "#efeae0",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false
+    },
+    {
+      "id": "a172",
+      "name": "Pine 1",
+      "type": "pine",
+      "position": [
+        -4.3,
+        2.67,
+        1.9
+      ],
+      "rotation": [
+        0,
+        0.7,
+        0
+      ],
+      "scale": [
+        1.15,
+        1.25,
+        1.15
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a173",
+      "name": "Pine 2",
+      "type": "pine",
+      "position": [
+        0.9,
+        2.67,
+        -3.6
+      ],
+      "rotation": [
+        0,
+        2.4,
+        0
+      ],
+      "scale": [
+        1.35,
+        1.5,
+        1.35
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a174",
+      "name": "Pine 3",
+      "type": "pine",
+      "position": [
+        5,
+        2.77,
+        -0.7
+      ],
+      "rotation": [
+        0,
+        4.1,
+        0
+      ],
+      "scale": [
+        0.9,
+        1,
+        0.9
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a175",
+      "name": "Round Tree 1",
+      "type": "tree",
+      "position": [
+        4.6,
+        2.78,
+        2
+      ],
+      "rotation": [
+        0,
+        1.2,
+        0
+      ],
+      "scale": [
+        1,
+        1.05,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 3
+    },
+    {
+      "id": "a176",
+      "name": "Round Tree 2",
+      "type": "tree",
+      "position": [
+        -1.6,
+        2.68,
+        -3.1
+      ],
+      "rotation": [
+        0,
+        3.6,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.85,
+        0.8
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.85,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 9
+    },
+    {
+      "id": "a177",
+      "name": "Bush 1",
+      "type": "rock",
+      "position": [
+        -3.4,
+        3.02,
+        -1.2
+      ],
+      "rotation": [
+        0,
+        1,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.45,
+        0.75
+      ],
+      "color": "#4e7d44",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 71,
+      "amp": 0.22,
+      "detail": 2
+    },
+    {
+      "id": "a178",
+      "name": "Bush 2",
+      "type": "rock",
+      "position": [
+        2.6,
+        3.11,
+        -1.9
+      ],
+      "rotation": [
+        0,
+        2.2,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.4,
+        0.65
+      ],
+      "color": "#5e9350",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 72,
+      "amp": 0.22,
+      "detail": 2
+    },
+    {
+      "id": "a179",
+      "name": "Bush 3",
+      "type": "rock",
+      "position": [
+        -5,
+        2.94,
+        -2.6
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.35,
+        0.6
+      ],
+      "color": "#4e7d44",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 73,
+      "amp": 0.22,
+      "detail": 2
+    },
+    {
+      "id": "a180",
+      "name": "Grass Tuft 1",
+      "type": "grass",
+      "position": [
+        1.6,
+        2.66,
+        3.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 80
+    },
+    {
+      "id": "a181",
+      "name": "Grass Tuft 2",
+      "type": "grass",
+      "position": [
+        -2,
+        2.66,
+        0.6
+      ],
+      "rotation": [
+        0,
+        0.9,
+        0
+      ],
+      "scale": [
+        1,
+        1.08,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 81
+    },
+    {
+      "id": "a182",
+      "name": "Grass Tuft 3",
+      "type": "grass",
+      "position": [
+        0.2,
+        2.66,
+        1.9
+      ],
+      "rotation": [
+        0,
+        1.8,
+        0
+      ],
+      "scale": [
+        1,
+        1.26,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 82
+    },
+    {
+      "id": "a183",
+      "name": "Grass Tuft 4",
+      "type": "grass",
+      "position": [
+        3.9,
+        2.66,
+        0.2
+      ],
+      "rotation": [
+        0,
+        2.7,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 83
+    },
+    {
+      "id": "a184",
+      "name": "Grass Tuft 5",
+      "type": "grass",
+      "position": [
+        -4.6,
+        2.66,
+        0
+      ],
+      "rotation": [
+        0,
+        3.6,
+        0
+      ],
+      "scale": [
+        1,
+        1.08,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 84
+    },
+    {
+      "id": "a185",
+      "name": "Grass Tuft 6",
+      "type": "grass",
+      "position": [
+        -0.9,
+        2.66,
+        -2.4
+      ],
+      "rotation": [
+        0,
+        4.5,
+        0
+      ],
+      "scale": [
+        1,
+        1.26,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 85
+    },
+    {
+      "id": "a186",
+      "name": "Grass Tuft 7",
+      "type": "grass",
+      "position": [
+        2.9,
+        2.66,
+        -2.9
+      ],
+      "rotation": [
+        0,
+        5.4,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 86
+    },
+    {
+      "id": "a187",
+      "name": "Grass Tuft 8",
+      "type": "grass",
+      "position": [
+        -3.1,
+        2.66,
+        2.6
+      ],
+      "rotation": [
+        0,
+        6.3,
+        0
+      ],
+      "scale": [
+        1,
+        1.08,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 87
+    },
+    {
+      "id": "a188",
+      "name": "Grass Tuft 9",
+      "type": "grass",
+      "position": [
+        4.9,
+        2.76,
+        1.1
+      ],
+      "rotation": [
+        0,
+        7.2,
+        0
+      ],
+      "scale": [
+        1,
+        1.26,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 88
+    },
+    {
+      "id": "a189",
+      "name": "Grass Tuft 10",
+      "type": "grass",
+      "position": [
+        0.8,
+        2.66,
+        -1.3
+      ],
+      "rotation": [
+        0,
+        8.1,
+        0
+      ],
+      "scale": [
+        1,
+        0.9,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.9,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 89
+    },
+    {
+      "id": "a190",
+      "name": "Sun",
+      "type": "sphere",
+      "position": [
+        -30,
+        8.5,
+        -40
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        2.6,
+        2.6,
+        2.6
+      ],
+      "color": "#2a1d12",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#ffb469",
+      "glow": 2.2,
+      "flat": false,
+      "doubleSide": false,
+      "renderOrder": 2
+    },
+    {
+      "id": "a191",
+      "name": "Sun Halo",
+      "type": "sphere",
+      "position": [
+        -30,
+        8.5,
+        -40
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        5.2,
+        5.2,
+        5.2
+      ],
+      "color": "#2a1d12",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 0.14,
+      "emissive": "#ff9e4f",
+      "glow": 1.6,
+      "flat": false,
+      "doubleSide": false,
+      "renderOrder": 1
+    },
+    {
+      "id": "a192",
+      "name": "Cloud 1",
+      "type": "cloud",
+      "position": [
+        -20,
+        15,
+        -20
+      ],
+      "rotation": [
+        0,
+        0.3,
+        0
+      ],
+      "scale": [
+        2.6,
+        1.95,
+        2.6
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 201
+    },
+    {
+      "id": "a193",
+      "name": "Cloud 2",
+      "type": "cloud",
+      "position": [
+        14,
+        18,
+        -30
+      ],
+      "rotation": [
+        0,
+        1.2,
+        0
+      ],
+      "scale": [
+        3.2,
+        2.4,
+        3.2
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 202
+    },
+    {
+      "id": "a194",
+      "name": "Cloud 3",
+      "type": "cloud",
+      "position": [
+        30,
+        16,
+        0
+      ],
+      "rotation": [
+        0,
+        2.6,
+        0
+      ],
+      "scale": [
+        2.2,
+        1.65,
+        2.2
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 203
+    },
+    {
+      "id": "a195",
+      "name": "Cloud 4",
+      "type": "cloud",
+      "position": [
+        -30,
+        19,
+        8
+      ],
+      "rotation": [
+        0,
+        4,
+        0
+      ],
+      "scale": [
+        2.6,
+        1.95,
+        2.6
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 204
+    },
+    {
+      "id": "a196",
+      "name": "Cloud 5",
+      "type": "cloud",
+      "position": [
+        4,
+        21,
+        -42
+      ],
+      "rotation": [
+        0,
+        5.1,
+        0
+      ],
+      "scale": [
+        2.8,
+        2.1,
+        2.8
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 205
+    },
+    {
+      "id": "a197",
+      "name": "Cloud 6",
+      "type": "cloud",
+      "position": [
+        -40,
+        14,
+        -6
+      ],
+      "rotation": [
+        0,
+        5.9,
+        0
+      ],
+      "scale": [
+        1.8,
+        1.35,
+        1.8
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 206
+    },
+    {
+      "id": "a198",
+      "name": "Cloud 7",
+      "type": "cloud",
+      "position": [
+        20,
+        13,
+        20
+      ],
+      "rotation": [
+        0,
+        0.8,
+        0
+      ],
+      "scale": [
+        1.6,
+        1.2,
+        1.6
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 207
+    },
+    {
+      "id": "a199",
+      "name": "Gull 1",
+      "type": "bird",
+      "position": [
+        -8,
+        9,
+        -7
+      ],
+      "rotation": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.7,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a200",
+      "name": "Gull 2",
+      "type": "bird",
+      "position": [
+        6,
+        10.5,
+        -12
+      ],
+      "rotation": [
+        0,
+        2.4,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.7,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a201",
+      "name": "Gull 3",
+      "type": "bird",
+      "position": [
+        -16,
+        11,
+        -19
+      ],
+      "rotation": [
+        0,
+        4.2,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.7,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a202",
+      "name": "Gull 4",
+      "type": "bird",
+      "position": [
+        14,
+        8.5,
+        -16
+      ],
+      "rotation": [
+        0,
+        5.3,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.7,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a203",
+      "name": "Perched Gull",
+      "type": "bird",
+      "position": [
+        1.02,
+        1.14,
+        6.9
+      ],
+      "rotation": [
+        0,
+        3.7,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ],
+      "color": "#ffffff",
+      "metalness": 0.1,
+      "roughness": 0.7,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false
+    },
+    {
+      "id": "a204",
+      "name": "Distant Isle A",
+      "type": "rock",
+      "position": [
+        -42,
+        -0.75,
+        -34
+      ],
+      "rotation": [
+        0,
+        0.8,
+        0
+      ],
+      "scale": [
+        12,
+        0.7,
+        7
+      ],
+      "color": "#59627a",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 91,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a205",
+      "name": "Distant Isle B",
+      "type": "rock",
+      "position": [
+        34,
+        -0.8,
+        -46
+      ],
+      "rotation": [
+        0,
+        2.4,
+        0
+      ],
+      "scale": [
+        14,
+        0.8,
+        8
+      ],
+      "color": "#59627a",
+      "metalness": 0.1,
+      "roughness": 1,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "seed": 92,
+      "amp": 0.3,
+      "detail": 2
+    },
+    {
+      "id": "a206",
+      "name": "Buoy Body",
+      "type": "cylinder",
+      "position": [
+        7.6,
+        0.22,
+        6.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.11,
+        0.3
+      ],
+      "color": "#d64840",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": false,
+      "doubleSide": false,
+      "segments": 14
+    },
+    {
+      "id": "a207",
+      "name": "Buoy Cone",
+      "type": "cone",
+      "position": [
+        7.6,
+        0.55,
+        6.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.14,
+        0.3
+      ],
+      "color": "#d64840",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#000000",
+      "glow": 1,
+      "flat": true,
+      "doubleSide": false,
+      "segments": 14
+    },
+    {
+      "id": "a208",
+      "name": "Buoy Light",
+      "type": "sphere",
+      "position": [
+        7.6,
+        0.78,
+        6.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.11,
+        0.11,
+        0.11
+      ],
+      "color": "#37c8c3",
+      "metalness": 0.1,
+      "roughness": 0.4,
+      "wireframe": false,
+      "visible": true,
+      "opacity": 1,
+      "emissive": "#37c8c3",
+      "glow": 2,
+      "flat": false,
+      "doubleSide": false
+    }
+  ]
+}
