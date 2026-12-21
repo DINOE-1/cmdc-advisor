@@ -119,10 +119,14 @@ Flags override project settings for that launch only and are not persisted.
 
 ## Test
 
+Background: **GLM-5.3-Flash only vs GLM-5.3-Flash + deepseek-v4.1-flash (1214)**.
+
 `test/with-advisor/` and `test/without-advisor/` are the two finished project folders from the 3D
-test — open either `index.html` directly (file://, no server or network). Same prompt, same main
-model (`z-ai/glm-5.3-flash`, effort high), same tooling; only the advisor differs (with:
-`deepseek/deepseek-v4.1-flash` effort high, strict on).
+test — open either `index.html` directly (file://, no server or network). Both arms used the same
+prompt, the same main model (`z-ai/glm-5.3-flash`, effort high) and the same tooling:
+
+- **Without advisor:** GLM-5.3-Flash only
+- **With advisor:** GLM-5.3-Flash + `deepseek/deepseek-v4.1-flash` (1214), effort high, strict on
 
 The task: build a 3D modeling web app called **Forge 3D** (pure HTML/CSS/JS + local Three.js
 r149), then use it to create a **Low-Poly Lighthouse Island Diorama** that loads by default and
